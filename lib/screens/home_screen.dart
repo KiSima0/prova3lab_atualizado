@@ -313,7 +313,9 @@ class _HomeContentState
                 padding: const EdgeInsets.all(20),
 
                 decoration: BoxDecoration(
-                  color: Colors.grey.shade100,
+                  color: isDark
+                  ? Colors.grey.shade900
+                  : Colors.grey.shade100,
                   borderRadius: BorderRadius.circular(20),
                 ),
 
